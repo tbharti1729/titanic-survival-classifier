@@ -61,8 +61,8 @@ Target variable:
 
 | Model | Accuracy |
 |------|----------|
-| Baseline Logistic Regression | ~XX% |
-| Cleaned & Scaled Model | ~YY% |
+| Baseline Logistic Regression | ~81% |
+| Cleaned & Scaled Model | ~82% |
 
 Cleaning and proper preprocessing resulted in improved model performance, indicating that missing value handling and feature preparation significantly impact predictive accuracy.
 
